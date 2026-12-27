@@ -1,0 +1,7 @@
+# Verified together on Python 3.10 and 3.13 (see README).
+scikit-learn==1.7.2
+numpy==2.2.6
+scipy==1.15.3
+joblib==1.6.0
+pyarrow==25.0.1
+streamlit==1.65.0

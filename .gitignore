@@ -1,0 +1,23 @@
+# Data: downloaded by evaluate.py, not part of the repository
+data/
+*.parquet
+
+# Trained models: rebuilt by evaluate.py in about half a minute
+*.joblib
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Results are written on every run
+results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
