@@ -162,8 +162,10 @@ why, instead of returning a confident-looking label.
 | `app.py` | The Streamlit interface |
 | `tests/test_predictor.py` | 70 tests: model loading, expected intents for real messages, ordering of the top-3, and every refusal case |
 | `screenshots/` | Captured from the running app |
+| `Banking77-Complete-Project.ipynb` | The course submission notebook: the full study, every preprocessing and TF-IDF comparison, with outputs |
+| `Banking77-Project-Report.pdf` | The written report |
+| `Banking77-Slides.pdf` | The presentation slides |
 | `data/`, `results/`, `*.joblib` | Not in git; `evaluate.py` creates them |
-
 Run the tests after `evaluate.py` has produced the model files:
 
 ```bash
